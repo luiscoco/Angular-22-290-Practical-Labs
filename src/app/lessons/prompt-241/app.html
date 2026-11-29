@@ -1,0 +1,3 @@
+<h2>Reactive dynamic input binding</h2>
+<label>Parent title<input [ngModel]="title()" (ngModelChange)="title.set($event)" /></label
+><button (click)="create()">Create bound card</button><ng-container #slot />

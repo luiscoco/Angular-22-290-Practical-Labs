@@ -1,0 +1,5 @@
+<h2>Generic API page</h2>
+<p>Total: {{ page.total }}</p>
+@for (item of page.items; track item.id) {
+  <p>{{ item.name }}</p>
+}

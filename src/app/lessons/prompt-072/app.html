@@ -1,0 +1,10 @@
+<h2>Injectable business logic</h2>
+<label
+  >Quantity <input type="number" [ngModel]="quantity()" (ngModelChange)="quantity.set($event)"
+/></label>
+<p>Injectable total: {{ total() }}</p>
+<p>Service total: {{ automaticTotal() }}</p>
+<p>
+  Both decorators supply reusable injected logic. Service auto-provides by default; Injectable uses
+  an explicit providedIn configuration.
+</p>

@@ -1,0 +1,5 @@
+<h2>Durable offline edit queue</h2>
+<label>Product name<input [ngModel]="name()" (ngModelChange)="name.set($event)" /></label
+><button (click)="save()">Queue edit locally</button><button (click)="sync()">Synchronize</button>
+<p role="status">{{ status() }}</p>
+<pre>{{ pending() | json }}</pre>

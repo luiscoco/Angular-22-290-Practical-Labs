@@ -1,0 +1,8 @@
+<h2>Real browser push subscription</h2>
+<button (click)="subscribe()">Allow and subscribe to lesson push</button
+><button (click)="send()">Send local test notification</button>
+<p role="status">{{ status() }}</p>
+<p>
+  Run the production PWA server. The local sender generates development VAPID keys; production must
+  persist its own keys and authenticated subscriptions.
+</p>

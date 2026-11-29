@@ -1,0 +1,6 @@
+<h2>Headless accessible listbox</h2>
+<div ngListbox aria-label="Course level" [(value)]="selected" class="options">
+  <div ngOption value="Beginner" label="Beginner">Beginner</div>
+  <div ngOption value="Advanced" label="Advanced">Advanced</div>
+</div>
+<p>Selected: {{ selected() | json }}</p>

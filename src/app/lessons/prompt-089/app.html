@@ -1,0 +1,13 @@
+<h2>Named template context</h2>
+<ng-template #card let-title let-level="level"
+  ><section>
+    <h3>{{ title }}</h3>
+    <p>{{ level }}</p>
+  </section></ng-template
+><ng-container
+  [ngTemplateOutlet]="card"
+  [ngTemplateOutletContext]="{ $implicit: 'Signals', level: level() }"
+/><select [ngModel]="level()" (ngModelChange)="level.set($event)">
+  <option>beginner</option>
+  <option>advanced</option>
+</select>

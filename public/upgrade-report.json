@@ -1,0 +1,8 @@
+{
+  "angular": "22.3.0",
+  "cli": "22.3.0",
+  "typescript": "6.0.3",
+  "node": "v24.21.0",
+  "cliNodeRange": "^22.22.3 || ^24.15.0 || >=26.0.0",
+  "compilerTypeScriptRange": ">=6.0 <6.1"
+}

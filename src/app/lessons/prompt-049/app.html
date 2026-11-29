@@ -1,0 +1,5 @@
+<h2>Angular 22 expressions</h2>
+<p>All: {{ prices() | json }}</p>
+<p>Under 20: {{ prices().filter((price) => price < 20) | json }}</p>
+<p>With extra item: {{ [...prices(), 35] | json }}</p>
+<button (click)="prices.set([2, 8, 30])">Replace prices</button>

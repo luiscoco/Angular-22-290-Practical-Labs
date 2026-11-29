@@ -1,0 +1,13 @@
+<h2>Headless tabbed lesson</h2>
+<div ngTabs>
+  <div ngTabList aria-label="Lesson sections" [(selectedTab)]="selected" selectionMode="explicit">
+    <button ngTab value="overview">Overview</button><button ngTab value="code">Code</button>
+  </div>
+  <div ngTabPanel value="overview">
+    <ng-template ngTabContent><p>The conceptual overview.</p></ng-template>
+  </div>
+  <div ngTabPanel value="code">
+    <ng-template ngTabContent><pre>const count = signal(0);</pre></ng-template>
+  </div>
+</div>
+<p>Selected tab: {{ selected() }}</p>

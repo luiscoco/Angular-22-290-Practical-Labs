@@ -1,0 +1,6 @@
+<h2>Angular is running</h2>
+<p>Framework version: {{ version }}</p>
+<button (click)="ready.set(true)">Verify application interaction</button>
+@if (ready()) {
+  <p role="status">The application is interactive.</p>
+}

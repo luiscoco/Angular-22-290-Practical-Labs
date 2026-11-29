@@ -1,0 +1,9 @@
+<h2>Single and multiple selection</h2>
+<course-select label="Course level" [options]="levels" [(value)]="level" /><course-select
+  label="Topics"
+  [options]="topicOptions"
+  [multi]="true"
+  [(value)]="topics"
+/>
+<p>Level: {{ level() | json }}</p>
+<p>Topics: {{ topics() | json }}</p>

@@ -1,0 +1,7 @@
+<h2>Validate and transform HTTP data</h2>
+@if (names.error()) {
+  <p role="alert">Unexpected API contract.</p>
+}
+@if (names.hasValue()) {
+  <pre>{{ names.value() | json }}</pre>
+}

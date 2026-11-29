@@ -1,0 +1,4 @@
+<h2>Per-request interceptor context</h2>
+<button (click)="load(true)">Load with tracing</button
+><button (click)="load(false)">Load without tracing</button>
+<pre>{{ log.events() | json }}</pre>

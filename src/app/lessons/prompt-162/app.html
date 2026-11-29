@@ -1,0 +1,17 @@
+<h2>Responsive Material dashboard shell</h2>
+<mat-toolbar><button mat-button (click)="nav.toggle()">Menu</button>Course dashboard</mat-toolbar
+><mat-sidenav-container class="shell"
+  ><mat-sidenav #nav [mode]="narrow() ? 'over' : 'side'" [opened]="!narrow()"
+    ><mat-nav-list
+      ><a mat-list-item [routerLink]="[]" [queryParams]="{ section: 'overview' }">Overview</a
+      ><a mat-list-item [routerLink]="[]" [queryParams]="{ section: 'courses' }"
+        >Courses</a
+      ></mat-nav-list
+    ></mat-sidenav
+  ><mat-sidenav-content
+    ><section>
+      <h3>{{ section() }}</h3>
+      <p>Viewport mode: {{ narrow() ? 'overlay' : 'persistent' }}</p>
+    </section></mat-sidenav-content
+  ></mat-sidenav-container
+>

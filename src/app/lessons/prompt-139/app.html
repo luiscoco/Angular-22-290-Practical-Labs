@@ -1,0 +1,5 @@
+<h2>ControlValueAccessor rating</h2>
+<legacy-rating [formControl]="rating" />
+<p>Parent value: {{ value() }}</p>
+<button (click)="rating.setValue(5)">Set 5 from parent</button
+><button (click)="rating.disabled ? rating.enable() : rating.disable()">Toggle disabled</button>

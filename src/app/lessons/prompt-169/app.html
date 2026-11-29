@@ -1,0 +1,27 @@
+<h2>Anchored interactive overlay</h2>
+<button
+  cdkOverlayOrigin
+  #origin="cdkOverlayOrigin"
+  [attr.aria-expanded]="open()"
+  (click)="open.set(!open())"
+>
+  Open help</button
+><ng-template
+  cdkConnectedOverlay
+  [cdkConnectedOverlayOrigin]="origin"
+  [cdkConnectedOverlayOpen]="open()"
+  [cdkConnectedOverlayHasBackdrop]="true"
+  (backdropClick)="open.set(false)"
+  (overlayKeydown)="keydown($event)"
+  ><section
+    class="popup"
+    role="dialog"
+    aria-label="Course help"
+    cdkTrapFocus
+    [cdkTrapFocusAutoCapture]="true"
+  >
+    <h3>Course help</h3>
+    <p>Anchored template content with an explicit focus policy.</p>
+    <button cdkFocusInitial (click)="open.set(false)">Close help</button>
+  </section></ng-template
+>

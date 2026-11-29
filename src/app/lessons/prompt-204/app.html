@@ -1,0 +1,9 @@
+<h2>Backend-for-frontend session boundary</h2>
+<button (click)="login()">Log in through BFF</button
+><button (click)="refresh()">Read session</button><button (click)="logout()">Log out</button>
+<p role="status">{{ status() }}</p>
+<pre>{{ session() | json }}</pre>
+<p>
+  The included classroom BFF simulates identity locally. Configure the production OIDC adapter to
+  complete an external Authorization Code + PKCE exchange.
+</p>

@@ -1,0 +1,7 @@
+<h2>Reactive search</h2>
+<label>Search products <input [formControl]="query" /></label>
+<ul>
+  @for (product of results(); track product.id) {
+    <li>{{ product.name }}</li>
+  }
+</ul>

@@ -1,0 +1,2 @@
+<div *ngFor="let course of courses; trackBy: trackId">{{course.name}}</div>
+<p *ngIf="courses.length">Results available</p>

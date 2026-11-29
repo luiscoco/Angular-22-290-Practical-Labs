@@ -1,0 +1,5 @@
+<h2>Functional interceptor</h2>
+<button (click)="load()">Send instrumented request</button>
+<pre>{{ result() | json }}</pre>
+<h3>Request log</h3>
+<pre>{{ log.events() | json }}</pre>

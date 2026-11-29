@@ -1,0 +1,5 @@
+<h2>Explicit read cache</h2>
+<button (click)="load()">Read public catalog</button
+><button (click)="invalidate()">Invalidate and refresh</button>
+<p>Interceptor cache hits: {{ cache.hits() }}</p>
+<pre>{{ result() | json }}</pre>

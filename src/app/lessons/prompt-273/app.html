@@ -1,0 +1,11 @@
+<h2>Non-JSON HTTP resources</h2>
+@if (text.hasValue()) {
+  <pre>{{ text.value() }}</pre>
+}
+@if (blob.hasValue()) {
+  <p>Blob size: {{ blob.value().size }} bytes</p>
+  <a [href]="download()" download="course-note.txt">Download lesson note</a>
+}
+@if (text.error() || blob.error()) {
+  <p role="alert">Lesson asset could not be loaded.</p>
+}

@@ -1,0 +1,10 @@
+<h2>Resource state handling</h2>
+<button (click)="fail.set(false)">Success</button><button (click)="fail.set(true)">Failure</button>
+<p>Status: {{ value.status() }}</p>
+@if (value.isLoading()) {
+  <p role="status">Loading</p>
+} @else if (value.error()) {
+  <p role="alert">The controlled load failed.</p>
+} @else if (value.hasValue()) {
+  <p>{{ value.value() }}</p>
+}

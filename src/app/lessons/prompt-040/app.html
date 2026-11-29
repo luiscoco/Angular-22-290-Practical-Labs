@@ -1,0 +1,6 @@
+<h2>Lifetime-safe interval</h2>
+<button (click)="mounted.set(!mounted())">Mount / destroy timer</button>
+@if (mounted()) {
+  <owned-timer />
+}
+<p>Total ticks: {{ clock.ticks() }}</p>

@@ -1,0 +1,6 @@
+<h2>Property and attribute bindings</h2>
+<label
+  ><input type="checkbox" [ngModel]="disabled()" (ngModelChange)="disabled.set($event)" /> Disable
+  action</label
+><button [disabled]="disabled()" [attr.aria-label]="label()">{{ label() }}</button>
+<p>Button disabled property: {{ disabled() }}</p>

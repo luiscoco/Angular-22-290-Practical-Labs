@@ -1,0 +1,8 @@
+<h2>Offline public catalog</h2>
+<button (click)="load()">Load cached catalog</button>
+<p role="status">{{ status() }}</p>
+<pre>{{ data() | json }}</pre>
+<p>
+  Use the production PWA server, load once online, then switch the browser offline. Private API
+  routes are excluded from the worker data cache.
+</p>

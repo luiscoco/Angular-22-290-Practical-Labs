@@ -1,0 +1,5 @@
+<h2>Scoped authentication header</h2>
+<button (click)="session.token.set('classroom-demo-token')">Set demo token</button
+><button (click)="session.token.set('')">Clear token</button
+><button (click)="load()">Inspect header presence</button>
+<pre>{{ result() | json }}</pre>

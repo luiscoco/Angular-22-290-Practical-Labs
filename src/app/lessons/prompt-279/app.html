@@ -1,0 +1,6 @@
+<h2>Managed form submission</h2>
+<label>Student name<input [formField]="fields.name" /></label
+><button [disabled]="fields().submitting()" (click)="save()">Save registration</button>
+<p>Submitting: {{ fields().submitting() }}</p>
+<p>Completed saves: {{ saves() }}</p>
+<p role="status">{{ status() }}</p>

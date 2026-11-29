@@ -1,0 +1,12 @@
+<h2>Quality gate playground</h2>
+<label>Card title<input [ngModel]="title()" (ngModelChange)="title.set($event)" /></label>
+<section aria-labelledby="quality-title">
+  <h3 id="quality-title">{{ title() }}</h3>
+  <button (click)="enabled.set(!enabled())" [attr.aria-pressed]="enabled()">
+    Course selected: {{ enabled() }}
+  </button>
+</section>
+<p>
+  Run npm run quality for build, lint, unit, accessibility and browser checks. Coverage thresholds
+  are configured for testable application code.
+</p>

@@ -1,0 +1,48 @@
+{
+  "compileOnSave": false,
+  "compilerOptions": {
+    "paths": {
+      "course-ui": [
+        "./projects/course-ui/src/public-api.ts"
+      ]
+    },
+    "noImplicitOverride": true,
+    "noPropertyAccessFromIndexSignature": true,
+    "noImplicitReturns": true,
+    "noFallthroughCasesInSwitch": true,
+    "skipLibCheck": true,
+    "isolatedModules": true,
+    "experimentalDecorators": true,
+    "importHelpers": true,
+    "target": "ES2022",
+    "module": "preserve",
+    "strict": true
+  },
+  "angularCompilerOptions": {
+    "enableI18nLegacyMessageIdFormat": false,
+    "strictInjectionParameters": true,
+    "strictInputAccessModifiers": true,
+    "strictTemplates": true
+  },
+  "files": [],
+  "references": [
+    {
+      "path": "./tsconfig.app.json"
+    },
+    {
+      "path": "./tsconfig.spec.json"
+    },
+    {
+      "path": "./projects/ssr-lessons/tsconfig.app.json"
+    },
+    {
+      "path": "./projects/course-ui/tsconfig.lib.json"
+    },
+    {
+      "path": "./projects/course-ui/tsconfig.spec.json"
+    },
+    {
+      "path": "./projects/admin-consumer/tsconfig.app.json"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+<h2>Reactive HTTP query</h2>
+<label>Search products <input [ngModel]="query()" (ngModelChange)="query.set($event)" /></label>
+@if (products.isLoading()) {
+  <p>Searching...</p>
+}
+@if (products.hasValue()) {
+  @for (product of products.value(); track product.id) {
+    <p>{{ product.name }}</p>
+  }
+}

@@ -1,0 +1,8 @@
+<h2>Correct condition before retry</h2>
+<button (click)="state.fail.set(false)">Correct external failure condition</button>
+@boundary {
+  <boundary-risky-child-252 />
+} @error {
+  <p role="alert">Panel failed. Correct the condition, then retry.</p>
+  <button (click)="$reset()">Retry boundary</button>
+}

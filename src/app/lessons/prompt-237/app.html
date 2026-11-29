@@ -1,0 +1,7 @@
+<h2>Native CSS enter and leave</h2>
+<button (click)="visible.set(!visible())">Toggle animated card</button>
+@if (visible()) {
+  <section animate.enter="entering" animate.leave="leaving">
+    Angular owns this card lifecycle.
+  </section>
+}

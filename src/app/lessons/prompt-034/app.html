@@ -1,0 +1,4 @@
+<h2>Model-based two-way binding</h2>
+<quantity-stepper [(value)]="quantity" />
+<p>Parent value: {{ quantity() }}</p>
+<button (click)="quantity.set(10)">Set from parent</button>

@@ -1,0 +1,8 @@
+<h2>Installable production PWA</h2>
+<p>Worker enabled: {{ enabled() }}</p>
+<button (click)="check()">Check for application update</button>
+<p role="status">{{ status() }}</p>
+<p>
+  Run npm run build and npm run serve:pwa, then inspect the manifest and Service Workers panel on
+  localhost:4400.
+</p>

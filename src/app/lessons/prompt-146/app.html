@@ -1,0 +1,6 @@
+<h2>Signal Form HTTP validation</h2>
+<label>Username <input [formField]="fields.username" /></label>
+<p>Pending: {{ fields.username().pending() }}</p>
+<p>Valid: {{ fields.username().valid() }}</p>
+<pre>{{ fields.username().errors() | json }}</pre>
+<p>Try ada, admin, or a new name.</p>

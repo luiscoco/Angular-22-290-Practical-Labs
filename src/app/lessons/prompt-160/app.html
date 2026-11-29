@@ -1,0 +1,7 @@
+<h2>Compare state ownership approaches</h2>
+<section>
+  <button (click)="local.update(increment)">Local Signal: {{ local() }}</button
+  ><button (click)="service.increment()">Scoped service: {{ service.count() }}</button
+  ><button (click)="signals.increment()">NgRx SignalStore: {{ signals.count() }}</button
+  ><button (click)="incrementClassic()">Classic NgRx Store: {{ classic() }}</button>
+</section>

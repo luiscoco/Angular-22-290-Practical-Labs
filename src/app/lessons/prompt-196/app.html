@@ -1,0 +1,6 @@
+<h2>OnPush reference boundary</h2>
+<button (click)="mutate()">Mutate object in place</button
+><button (click)="replace()">Replace object immutably</button
+><button (click)="reset()">Reset</button>
+<p>Parent read: {{ student().name }}</p>
+<onpush-student [student]="student()" />

@@ -1,0 +1,22 @@
+.enter {
+  animation: fade 200ms ease-out;
+}
+.leave {
+  animation: fade 200ms ease-in reverse;
+}
+@keyframes fade {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .enter,
+  .leave {
+    animation-duration: 1ms;
+  }
+}

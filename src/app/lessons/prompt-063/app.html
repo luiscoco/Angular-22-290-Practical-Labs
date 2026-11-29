@@ -1,0 +1,10 @@
+<h2>Cancel superseded work</h2>
+<button (click)="id.set('signals')">Signals</button
+><button (click)="id.set('routing')">Routing</button>
+<p>Selected: {{ id() }}; cancellations: {{ cancelled() }}</p>
+@if (course.isLoading()) {
+  <p>Loading selected course...</p>
+}
+@if (course.hasValue()) {
+  <p>{{ course.value().title }}</p>
+}

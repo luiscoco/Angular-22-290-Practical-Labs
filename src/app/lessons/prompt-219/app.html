@@ -1,0 +1,10 @@
+<h2>Search and create workflow</h2>
+<label>Search inventory<input [ngModel]="query()" (ngModelChange)="query.set($event)" /></label
+><button (click)="load()">Search inventory</button
+><label>New product name<input [ngModel]="name()" (ngModelChange)="name.set($event)" /></label
+><button (click)="create()">Create product</button>
+<ul>
+  @for (product of products(); track product.id) {
+    <li>{{ product.name }}</li>
+  }
+</ul>

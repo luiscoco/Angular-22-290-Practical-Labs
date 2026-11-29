@@ -1,0 +1,18 @@
+<h2>Grouped switch cases</h2>
+<select aria-label="Order status" [ngModel]="status()" (ngModelChange)="status.set($event)">
+  <option>pending</option>
+  <option>processing</option>
+  <option>shipped</option>
+</select>
+
+@let current = status();
+@switch (current) {
+  @case ('pending')
+  @case ('processing') {
+    <p>Order in progress</p>
+  }
+  @case ('shipped') {
+    <p>Order is on its way</p>
+  }
+  @default never;
+}

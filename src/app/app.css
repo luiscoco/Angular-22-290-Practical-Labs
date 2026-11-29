@@ -1,0 +1,104 @@
+:host {
+  display: block;
+}
+header {
+  background: #0c123d;
+  color: white;
+  padding: 24px 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.brand {
+  font-size: 25px;
+  font-weight: 800;
+}
+.brand span {
+  font-weight: 500;
+  margin-left: 14px;
+  font-size: 18px;
+}
+header p {
+  color: #ccd4ee;
+}
+.workspace {
+  display: grid;
+  grid-template-columns: 285px 1fr;
+  min-height: calc(100vh - 100px);
+}
+aside {
+  background: white;
+  border-right: 1px solid #dce3f0;
+  padding: 22px 14px;
+  height: calc(100vh - 100px);
+  position: sticky;
+  top: 0;
+  overflow: auto;
+}
+aside label {
+  display: block;
+  font-weight: 700;
+  margin: 0 8px 8px;
+}
+aside input {
+  width: 100%;
+  margin: 0 0 16px;
+}
+nav a {
+  display: flex;
+  gap: 12px;
+  padding: 11px;
+  border-radius: 8px;
+  text-decoration: none;
+  color: #253254;
+  font-size: 14px;
+}
+nav a b {
+  color: #6d28d9;
+  min-width: 27px;
+}
+nav a.active {
+  background: #f0eaff;
+  color: #4c1d95;
+}
+main {
+  padding: 38px;
+  min-width: 0;
+}
+.eyebrow {
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  color: #6d28d9;
+  margin-bottom: 14px;
+}
+.skip {
+  position: absolute;
+  top: -80px;
+  left: 10px;
+  background: white;
+  padding: 12px;
+}
+.skip:focus {
+  top: 10px;
+  z-index: 5;
+}
+@media (max-width: 760px) {
+  .workspace {
+    grid-template-columns: 1fr;
+  }
+  aside {
+    height: 240px;
+    position: static;
+  }
+  header {
+    display: block;
+  }
+  .brand span {
+    display: block;
+    margin: 5px 0;
+  }
+  main {
+    padding: 24px;
+  }
+}

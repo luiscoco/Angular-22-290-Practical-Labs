@@ -1,0 +1,10 @@
+.measured-box {
+  box-sizing: border-box;
+  padding: 12px;
+  background: #eadcff;
+  border: 2px solid #7a2ce8;
+}
+textarea {
+  display: block;
+  width: min(100%, 650px);
+}

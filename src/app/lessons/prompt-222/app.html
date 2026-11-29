@@ -1,0 +1,18 @@
+<h2>Locale-aware formatting</h2>
+<label
+  >Locale<select [ngModel]="locale()" (ngModelChange)="locale.set($event)">
+    <option>en-US</option>
+    <option>es</option>
+    <option>ar</option>
+  </select></label
+>
+<p>{{ 12345.67 | number: '1.2-2' : locale() }}</p>
+<p>{{ 1234.5 | currency: 'EUR' : 'symbol' : '1.2-2' : locale() }}</p>
+<p>{{ date | date: 'longDate' : 'UTC' : locale() }}</p>
+<label
+  >Lesson count<input type="number" [ngModel]="count()" (ngModelChange)="count.set($event)"
+/></label>
+<p i18n="Lesson plural@@lessonPlural">
+  Course:
+  {count(), plural, =0 {No lessons} =1 {One lesson} other {{{count()}} lessons}}
+</p>

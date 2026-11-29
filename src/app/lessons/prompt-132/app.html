@@ -1,0 +1,7 @@
+<h2>Typed Reactive Forms</h2>
+<form [formGroup]="profile" (ngSubmit)="save()">
+  <label>Name <input formControlName="name" /></label
+  ><label>Email <input formControlName="email" /></label
+  ><button [disabled]="profile.invalid">Save profile</button>
+</form>
+<pre>{{ saved() | json }}</pre>

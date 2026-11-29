@@ -1,0 +1,10 @@
+<h2>Transferred public catalog</h2>
+@if (catalog.error()) {
+  <p role="alert">Start the local API before loading this server page.</p>
+}
+@if (catalog.hasValue()) {
+  @for (item of catalog.value(); track item.id) {
+    <p>{{ item.name }}</p>
+  }
+}
+<p>Inspect the browser Network panel: hydration should reuse the safe server response.</p>

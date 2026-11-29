@@ -1,0 +1,8 @@
+<h2>Dynamic dependency graph</h2>
+<label
+  ><input type="checkbox" [ngModel]="enabled()" (ngModelChange)="enabled.set($event)" /> Read
+  value</label
+><label
+  >Value <input type="number" [ngModel]="value()" (ngModelChange)="value.set($event)"
+/></label>
+<p>Derived result: {{ result() }}</p>

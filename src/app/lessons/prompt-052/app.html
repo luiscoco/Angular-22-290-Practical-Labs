@@ -1,0 +1,6 @@
+<h2>Computed order total</h2>
+<label>Price <input type="number" [ngModel]="price()" (ngModelChange)="price.set($event)" /></label
+><label
+  >Quantity
+  <input type="number" [ngModel]="quantity()" (ngModelChange)="quantity.set($event)" /></label
+><strong>Total: {{ total() }}</strong>

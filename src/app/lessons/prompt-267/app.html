@@ -1,0 +1,8 @@
+<h2>Inspect duplicated provider state</h2>
+<button (click)="state.count.update(increment)">Parent count: {{ state.count() }}</button
+><button (click)="fixed.set(!fixed())">Use corrected scope: {{ fixed() }}</button>
+@if (fixed()) {
+  <shared-scope-child />
+} @else {
+  <duplicate-scope-child />
+}

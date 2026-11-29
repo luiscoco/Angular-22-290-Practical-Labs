@@ -1,0 +1,15 @@
+.board {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+.board section {
+  min-height: 200px;
+}
+.task {
+  padding: 14px;
+  margin: 8px 0;
+  background: #ede7ff;
+  border-radius: 8px;
+  cursor: grab;
+}

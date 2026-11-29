@@ -1,0 +1,7 @@
+<h2>Reusable template context</h2>
+<ng-template #greeting let-name
+  ><p>Hello, {{ name }}!</p></ng-template
+>
+@for (person of people; track person) {
+  <ng-container [ngTemplateOutlet]="greeting" [ngTemplateOutletContext]="{ $implicit: person }" />
+}

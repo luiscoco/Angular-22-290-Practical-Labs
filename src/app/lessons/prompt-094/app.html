@@ -1,0 +1,4 @@
+<h2>URL-owned paging state</h2>
+<button (click)="next()">Next page</button>
+<p>Page: {{ page() }}</p>
+<a routerLink="/prompt-094" [queryParams]="{ page: 1, sort: 'name' }">Reset page with sort</a>

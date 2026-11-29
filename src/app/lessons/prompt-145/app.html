@@ -1,0 +1,7 @@
+<h2>Cross-field validation</h2>
+<label>Password <input type="password" [formField]="fields.password" /></label
+><label>Confirm <input type="password" [formField]="fields.confirm" /></label
+><label>Start <input type="date" [formField]="fields.start" /></label
+><label>End <input type="date" [formField]="fields.end" /></label>
+<pre>{{ fields.confirm().errors() | json }}</pre>
+<pre>{{ fields.end().errors() | json }}</pre>

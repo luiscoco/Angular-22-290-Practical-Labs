@@ -1,0 +1,31 @@
+<h2>Angular + .NET inventory application</h2>
+<button (click)="login()">Connect classroom manager session</button
+><label>Search inventory<input [ngModel]="query()" (ngModelChange)="query.set($event)" /></label
+><button (click)="search()">Load inventory</button
+><label>New item<input [ngModel]="name()" (ngModelChange)="name.set($event)" /></label
+><button (click)="create()">Create inventory item</button>
+<p role="status">{{ status() }}</p>
+<table>
+  <thead>
+    <tr>
+      <th>Item</th>
+      <th>Stock</th>
+      <th>Action</th>
+    </tr>
+  </thead>
+  <tbody>
+    @for (item of result().items; track item.id) {
+      <tr>
+        <td>{{ item.name }}</td>
+        <td>{{ item.stock }}</td>
+        <td>
+          <button (click)="restock(item)">Restock {{ item.name }}</button
+          ><button (click)="remove(item.id)">Delete {{ item.name }}</button>
+        </td>
+      </tr>
+    }
+  </tbody>
+</table>
+<p>Total: {{ result().total }}; page {{ page() }}</p>
+<button [disabled]="page() === 1" (click)="previous()">Previous inventory page</button>
+<button [disabled]="page() * 5 >= result().total" (click)="next()">Next inventory page</button>

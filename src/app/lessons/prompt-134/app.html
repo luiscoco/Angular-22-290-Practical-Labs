@@ -1,0 +1,5 @@
+<h2>Asynchronous username validation</h2>
+<label>Username <input [formControl]="username" /></label>
+<p>Status: {{ status() }}</p>
+<pre>{{ username.errors | json }}</pre>
+<p>Try ada, admin, or a new name; blur to validate.</p>

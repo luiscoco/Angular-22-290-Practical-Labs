@@ -1,0 +1,10 @@
+<h2>Angular CLI MCP configuration builder</h2>
+<pre>{{ config | json }}</pre>
+<button (click)="copy()">Copy workspace configuration</button>
+@if (copied()) {
+  <p role="status">Copied. Save as .vscode/mcp.json in the workspace.</p>
+}
+<p>
+  Start the configured server in your editor and inspect its available tools before requesting a
+  change.
+</p>

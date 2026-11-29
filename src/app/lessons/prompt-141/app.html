@@ -1,0 +1,7 @@
+<h2>Signal Forms registration</h2>
+<form (submit)="save($event)">
+  <label>Email <input type="email" [formField]="fields.email" /></label
+  ><label>Password <input type="password" [formField]="fields.password" /></label
+  ><button [disabled]="fields().invalid()">Prepare registration</button>
+</form>
+<p role="status">{{ result() }}</p>

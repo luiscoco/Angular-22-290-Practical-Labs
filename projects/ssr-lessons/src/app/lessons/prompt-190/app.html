@@ -1,0 +1,7 @@
+<h2>SSR reliability boundary</h2>
+<p>Fresh owned state: {{ owned.count() }}</p>
+@if (width() === null) {
+  <p>Browser measurement pending.</p>
+} @else {
+  <p>Browser viewport: {{ width() }}px</p>
+}

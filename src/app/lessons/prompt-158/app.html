@@ -1,0 +1,4 @@
+<h2>SSR-safe preference persistence</h2>
+<button (click)="setTheme('light')">Light</button><button (click)="setTheme('dark')">Dark</button>
+<section [class.dark]="theme()">Current theme: {{ theme() }}</section>
+<p role="status">{{ message() }}</p>

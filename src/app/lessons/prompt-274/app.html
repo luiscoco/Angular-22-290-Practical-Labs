@@ -1,0 +1,11 @@
+<h2>Reactive layout measurement</h2>
+<label
+  >Box width<input
+    type="range"
+    min="120"
+    max="360"
+    [ngModel]="width()"
+    (ngModelChange)="width.set(+$event)"
+/></label>
+<div #box class="measured-box">Measured content</div>
+<p role="status">Measured width: {{ measured() }} px</p>

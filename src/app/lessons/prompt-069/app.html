@@ -1,0 +1,8 @@
+<h2>Dependent HTTP resources</h2>
+<p>User status: {{ user.status() }}; orders status: {{ orders.status() }}</p>
+@if (user.hasValue()) {
+  <p>Orders for {{ user.value().name }}</p>
+}
+@if (orders.hasValue()) {
+  <pre>{{ orders.value() | json }}</pre>
+}

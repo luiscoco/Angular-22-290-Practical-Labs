@@ -1,0 +1,11 @@
+<h2>Nested form groups</h2>
+<form [formGroup]="order" (ngSubmit)="snapshot.set(order.getRawValue())">
+  <label>Customer <input formControlName="customer" /></label>
+  <fieldset formGroupName="shipping">
+    <legend>Shipping</legend>
+    <label>City <input formControlName="city" /></label
+    ><label>Postal code <input formControlName="postalCode" /></label>
+  </fieldset>
+  <button>Capture order</button>
+</form>
+<pre>{{ snapshot() | json }}</pre>

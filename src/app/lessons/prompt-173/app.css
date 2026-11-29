@@ -1,0 +1,27 @@
+.options {
+  background: white;
+  border: 1px solid #bcc8df;
+  border-radius: 9px;
+  padding: 6px;
+  max-height: 240px;
+  overflow: auto;
+  min-width: 250px;
+}
+[ngOption] {
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+[ngOption][data-active='true'] {
+  outline: 2px solid #0877b4;
+  outline-offset: -2px;
+}
+[ngOption][aria-selected='true'] {
+  background: #e9dfff;
+  font-weight: bold;
+}
+.popup {
+  background: white;
+  padding: 12px;
+  box-shadow: 0 12px 35px #14213f35;
+}

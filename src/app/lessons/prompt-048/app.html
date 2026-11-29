@@ -1,0 +1,4 @@
+<h2>Template reference values</h2>
+<label>Student name <input #nameField /></label
+><button (click)="captured.set(nameField.value); nameField.focus()">Capture and focus</button>
+<p>Captured: {{ captured() }}</p>

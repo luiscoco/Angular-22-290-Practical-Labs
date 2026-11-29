@@ -1,0 +1,4 @@
+<h2>Off-thread calculation</h2>
+<button [disabled]="busy()" (click)="run()">Run worker calculation</button
+><button (click)="clicks.update(increment)">Responsive UI clicks: {{ clicks() }}</button>
+<p role="status">{{ result() }}</p>

@@ -1,0 +1,15 @@
+<h2>RxJS-backed cancellable search</h2>
+<label>Search term<input [ngModel]="query()" (ngModelChange)="query.set($event)" /></label>
+<button (click)="fail.set(true)">Simulate failure</button
+><button (click)="fail.set(false); result.reload()">Recover resource</button>
+@if (result.isLoading()) {
+  <p role="status">Loading</p>
+}
+@if (result.error()) {
+  <p role="alert">Controlled local failure</p>
+}
+@if (result.hasValue()) {
+  <p>{{ result.value() }}</p>
+}
+<pre>{{ events() | json }}</pre>
+<p>The observable service is deliberately local; its delay makes cancellation visible.</p>

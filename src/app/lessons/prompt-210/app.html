@@ -1,0 +1,10 @@
+<h2>Security regression suite</h2>
+<ul>
+  @for (check of checks; track check) {
+    <li>{{ check }}</li>
+  }
+</ul>
+<p>
+  Run npm run test:security for real browser and API assertions. Open tests/security.spec.ts to
+  inspect the attack inputs and assertions.
+</p>

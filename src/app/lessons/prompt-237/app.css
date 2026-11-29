@@ -1,0 +1,28 @@
+.entering {
+  animation: arrive 0.25s ease-out;
+}
+.leaving {
+  animation: depart 0.2s ease-in;
+}
+@keyframes arrive {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes depart {
+  to {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .entering,
+  .leaving {
+    animation-duration: 1ms;
+  }
+}

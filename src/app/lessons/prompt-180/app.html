@@ -1,0 +1,14 @@
+<h2>Accessibility audit playground</h2>
+<button (click)="broken.set(!broken())">Demonstrate audit failure: {{ broken() }}</button>
+@if (broken()) {
+  <button aria-label="" style="color: #ddd; background: #fff" (click)="clicks.update(increment)">
+    +
+  </button>
+} @else {
+  <button aria-label="Add one course" (click)="clicks.update(increment)">Add course</button>
+}
+<p role="status">Courses: {{ clicks() }}</p>
+<p>
+  The default view is accessible. The deliberate failure mode demonstrates missing meaningful naming
+  and low contrast.
+</p>

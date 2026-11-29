@@ -1,0 +1,31 @@
+<a class="skip" href="#example">Skip to example</a>
+<header>
+  <h1 class="brand">Angular <span>Practical Learning Studio</span></h1>
+  <p>One focused, runnable lesson at a time</p>
+</header>
+<div class="workspace">
+  <aside>
+    <label for="search">Find a prompt</label>
+    <input
+      id="search"
+      type="search"
+      [ngModel]="query()"
+      (ngModelChange)="query.set($event)"
+      placeholder="Number or topic"
+    />
+    <nav aria-label="Lesson examples">
+      @for (lesson of lessons(); track lesson.number) {
+        <a
+          [routerLink]="'/prompt-' + lesson.number.toString().padStart(3, '0')"
+          routerLinkActive="active"
+          ><b>{{ lesson.number }}</b
+          ><span>{{ lesson.title }}</span></a
+        >
+      }
+    </nav>
+  </aside>
+  <main id="example" tabindex="-1">
+    <div class="eyebrow">LIVE EXAMPLE APPLICATION</div>
+    <router-outlet />
+  </main>
+</div>

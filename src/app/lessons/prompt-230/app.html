@@ -1,0 +1,7 @@
+<h2>Redacted production diagnostics</h2>
+<button (click)="report()">Report controlled diagnostic</button>
+<p>Recorded locally: {{ monitor.count() }}</p>
+<p>
+  Inspect the POST /api/telemetry payload. It contains a sanitized category and message, without
+  tokens, cookies or form contents.
+</p>

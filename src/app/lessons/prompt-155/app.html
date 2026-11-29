@@ -1,0 +1,9 @@
+<h2>Normalized entity collection</h2>
+<button (click)="add()">Add entity</button>
+@for (item of products(); track item.id) {
+  <section>
+    {{ item.id }}: {{ item.name }} <button (click)="rename(item.id)">Rename</button
+    ><button (click)="remove(item.id)">Remove</button>
+  </section>
+}
+<pre>{{ entities() | json }}</pre>

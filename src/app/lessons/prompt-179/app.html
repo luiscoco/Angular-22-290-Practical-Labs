@@ -1,0 +1,27 @@
+<h2>Tree and navigable grid</h2>
+<ul ngTree #tree="ngTree" aria-label="Course files" [(value)]="selected">
+  <li ngTreeItem #folder="ngTreeItem" [parent]="tree" value="src" label="Source folder">
+    src
+    <ul role="group">
+      <ng-template ngTreeItemGroup #group="ngTreeItemGroup" [ownedBy]="folder"
+        ><li ngTreeItem [parent]="group" value="app.ts" label="App TypeScript">app.ts</li>
+        <li ngTreeItem [parent]="group" value="app.html" label="App template">
+          app.html
+        </li></ng-template
+      >
+    </ul>
+  </li>
+</ul>
+<table ngGrid aria-label="Course scores">
+  <tbody>
+    <tr ngGridRow>
+      <td ngGridCell>Ada</td>
+      <td ngGridCell>96</td>
+    </tr>
+    <tr ngGridRow>
+      <td ngGridCell>Grace</td>
+      <td ngGridCell>98</td>
+    </tr>
+  </tbody>
+</table>
+<p>Tree selection: {{ selected() | json }}</p>

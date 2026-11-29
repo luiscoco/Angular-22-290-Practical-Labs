@@ -1,0 +1,4 @@
+<h2>Inspect sanitization</h2>
+<textarea aria-label="HTML input" [ngModel]="html()" (ngModelChange)="html.set($event)"></textarea>
+<pre>{{ cleaned() }}</pre>
+<div [innerHTML]="html()"></div>

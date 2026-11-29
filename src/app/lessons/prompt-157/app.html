@@ -1,0 +1,8 @@
+<h2>Bounded undo and redo</h2>
+<input aria-label="Draft" [ngModel]="history().current" (ngModelChange)="edit($event)" /><button
+  [disabled]="!history().past.length"
+  (click)="undo()"
+>
+  Undo</button
+><button [disabled]="!history().future.length" (click)="redo()">Redo</button>
+<pre>{{ history() | json }}</pre>

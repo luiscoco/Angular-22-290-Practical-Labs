@@ -1,0 +1,5 @@
+<h2>Test derived Signal state</h2>
+<label
+  >Quantity<input type="number" [ngModel]="quantity()" (ngModelChange)="quantity.set($event)"
+/></label>
+<p>Total: {{ total() | currency }}</p>

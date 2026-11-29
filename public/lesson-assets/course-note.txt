@@ -1,0 +1,1 @@
+Angular resources can load plain text and binary Blobs.

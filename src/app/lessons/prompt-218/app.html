@@ -1,0 +1,4 @@
+<h2>Deterministic stream transformation</h2>
+<label>Values<input [ngModel]="input()" (ngModelChange)="input.set($event)" /></label>
+<pre>{{ doubled() | json }}</pre>
+<p>Read the TestScheduler marble test for the same doubling contract over time.</p>

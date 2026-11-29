@@ -1,0 +1,10 @@
+<h2>Prefetch, loading and failure UI</h2>
+@defer (on interaction; prefetch on idle) {
+  <deferred-report />
+} @placeholder {
+  <button type="button">Open report</button>
+} @loading (after 100ms; minimum 300ms) {
+  <p role="status">Loading report...</p>
+} @error {
+  <p role="alert">Report code could not load. Reload to retry.</p>
+}

@@ -1,0 +1,7 @@
+<h2>Explicit resource refresh</h2>
+<button [disabled]="result.isLoading()" (click)="result.reload()">Reload</button>
+<p>Requests started: {{ requests() }}</p>
+<p>Status: {{ result.status() }}</p>
+@if (result.hasValue()) {
+  <p>{{ result.value() }}</p>
+}

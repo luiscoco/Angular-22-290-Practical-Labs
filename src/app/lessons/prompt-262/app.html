@@ -1,0 +1,9 @@
+<h2>Library engineering laboratory 262</h2>
+<label>Public badge label<input [ngModel]="label()" (ngModelChange)="label.set($event)" /></label
+><course-ui-badge [label]="label()" /><course-ui-counter [(value)]="value" />
+<p>Consumer value: {{ value() }}</p>
+<p>
+  These components are imported from the supported course-ui entry point. Run npm run
+  library:rehearsal to build, pack, install and build the separate admin consumer against the actual
+  tarball.
+</p>

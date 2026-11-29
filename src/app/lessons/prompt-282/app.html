@@ -1,0 +1,14 @@
+<h2>Configuration-driven form</h2>
+<label
+  >Field configuration<textarea
+    rows="9"
+    [ngModel]="json()"
+    (ngModelChange)="json.set($event)"
+  ></textarea></label
+><button (click)="apply()">Apply JSON configuration</button>
+<p role="status">{{ status() }}</p>
+@for (field of config(); track field.name) {
+  <label>{{ field.label }}<input [formField]="fields[field.name]" /></label>
+}
+<p>Form valid: {{ fields().valid() }}</p>
+<pre>{{ data() | json }}</pre>

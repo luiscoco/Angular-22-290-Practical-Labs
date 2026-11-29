@@ -1,0 +1,5 @@
+<h2>Conditional business rule</h2>
+<label><input type="checkbox" [formField]="fields.business" /> Business customer</label
+><label>Company <input [formField]="fields.company" /></label>
+<p>Company invalid: {{ fields.company().invalid() }}</p>
+<pre>{{ fields.company().errors() | json }}</pre>

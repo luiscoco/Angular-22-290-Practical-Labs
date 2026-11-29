@@ -1,0 +1,5 @@
+<h2>Inspect and repair a stale child</h2>
+<button (click)="mutate()">Reproduce stale child</button
+><button (click)="fix()">Repair input identity</button><button (click)="reset()">Reset</button>
+<p>Parent: {{ student().name }}</p>
+<inspection-child [student]="student()" />

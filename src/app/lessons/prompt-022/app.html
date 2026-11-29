@@ -1,0 +1,5 @@
+<h2>Container and presentation</h2>
+@for (course of courses; track course) {
+  <course-card [title]="course" (selected)="chosen.set($event)" />
+}
+<p>Selected: {{ chosen() }}</p>

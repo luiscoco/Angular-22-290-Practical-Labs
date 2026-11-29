@@ -1,0 +1,13 @@
+<h2>Reads and mutations have different ownership</h2>
+<input aria-label="New tag" [ngModel]="name()" (ngModelChange)="name.set($event)" /><button
+  [disabled]="saving()"
+  (click)="save()"
+>
+  Save tag
+</button>
+@if (error()) {
+  <p role="alert">{{ error() }}</p>
+}
+@if (tags.hasValue()) {
+  <pre>{{ tags.value() | json }}</pre>
+}

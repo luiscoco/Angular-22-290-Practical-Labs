@@ -1,0 +1,18 @@
+<h2>Reactive field state</h2>
+<label>Username <input [formField]="fields.username" /></label>
+<dl>
+  <dt>Valid</dt>
+  <dd>{{ fields.username().valid() }}</dd>
+  <dt>Invalid</dt>
+  <dd>{{ fields.username().invalid() }}</dd>
+  <dt>Dirty</dt>
+  <dd>{{ fields.username().dirty() }}</dd>
+  <dt>Touched</dt>
+  <dd>{{ fields.username().touched() }}</dd>
+  <dt>Pending</dt>
+  <dd>{{ fields.username().pending() }}</dd>
+</dl>
+@if (fields.username().touched() && fields.username().invalid()) {
+  <p role="alert">Correct the username before saving.</p>
+}
+<button [disabled]="fields().invalid() || fields().pending()">Save</button>

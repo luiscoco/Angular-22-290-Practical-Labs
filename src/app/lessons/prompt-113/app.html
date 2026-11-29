@@ -1,0 +1,5 @@
+<h2>Immutable HTTP parameters</h2>
+<label>Search <input [ngModel]="query()" (ngModelChange)="query.set($event)" /></label
+><button (click)="page.set(1); load()">Search</button><button (click)="next()">Next page</button>
+<p>Page: {{ page() }}</p>
+<pre>{{ result() | json }}</pre>

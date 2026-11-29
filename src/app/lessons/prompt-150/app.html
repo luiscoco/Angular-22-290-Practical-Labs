@@ -1,0 +1,11 @@
+<h2>Progressive forms migration boundary</h2>
+<section>
+  <h3>Reactive Forms feature</h3>
+  <label>Legacy email <input [formControl]="legacy" /></label
+  ><button (click)="toModern()">Copy value to Signal Form</button>
+</section>
+<section>
+  <h3>Signal Forms feature</h3>
+  <label>Modern email <input [formField]="modern.email" /></label
+  ><button (click)="toLegacy()">Copy value to Reactive Form</button>
+</section>

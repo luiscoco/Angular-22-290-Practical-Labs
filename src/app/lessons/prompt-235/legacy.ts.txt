@@ -1,0 +1,3 @@
+// Legacy timer mutates a plain field and relies on Zone.js to schedule checking.
+setTimeout(() => { this.count++; }, 250);
+// Migrated: update a template-read Signal, or use an explicit supported notification.

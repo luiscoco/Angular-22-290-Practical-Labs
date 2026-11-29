@@ -1,0 +1,16 @@
+.theme {
+  --space: 12px;
+  padding: var(--space);
+  color-scheme: light;
+}
+.theme-dark {
+  color-scheme: dark;
+}
+.theme section {
+  padding: calc(var(--space) * 2);
+  background: light-dark(#fff, #172033);
+  color: light-dark(#14213f, #fff);
+}
+.spacious {
+  --space: 20px;
+}

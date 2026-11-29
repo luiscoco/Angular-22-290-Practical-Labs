@@ -1,0 +1,17 @@
+<h2>Server paging plus a rendered window</h2>
+<button [disabled]="page() === 1" (click)="page.update(previous)">Previous page</button
+><button
+  [disabled]="rows.isLoading() || (rows.hasValue() && page() * 50 >= rows.value().total)"
+  (click)="page.update(next)"
+>
+  Next page
+</button>
+<p>Page: {{ page() }}</p>
+@if (rows.hasValue()) {
+  <p>Total records: {{ rows.value().total }}; loaded this page: {{ rows.value().items.length }}</p>
+  <cdk-virtual-scroll-viewport itemSize="48" class="viewport"
+    ><div *cdkVirtualFor="let row of rows.value().items; trackBy: trackId" class="row">
+      {{ row.id }} — {{ row.name }}
+    </div></cdk-virtual-scroll-viewport
+  >
+}

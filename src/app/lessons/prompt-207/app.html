@@ -1,0 +1,5 @@
+<h2>Safe API failure messages</h2>
+<button (click)="request(401)">401 authentication</button
+><button (click)="request(403)">403 authorization</button
+><button (click)="request(500)">500 server error</button>
+<p role="alert">{{ status() }}</p>

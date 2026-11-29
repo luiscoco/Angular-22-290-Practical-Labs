@@ -1,0 +1,15 @@
+<h2>REST product workflow</h2>
+<button (click)="login()">Start local instructor session</button
+><button (click)="load()">Read products</button
+><input
+  aria-label="New product name"
+  [ngModel]="name()"
+  (ngModelChange)="name.set($event)"
+/><button (click)="add()">Create</button><button (click)="rename()">Rename first</button
+><button (click)="remove()">Delete first</button>
+<p role="status">{{ message() }}</p>
+<ul>
+  @for (item of items(); track item.id) {
+    <li>{{ item.name }} — {{ item.price }}</li>
+  }
+</ul>

@@ -1,0 +1,10 @@
+<h2>Accessible editor toolbar</h2>
+<div ngToolbar aria-label="Text formatting">
+  <button ngToolbarWidget [attr.aria-pressed]="bold()" (click)="bold.set(!bold())">Bold</button
+  ><button ngToolbarWidget [attr.aria-pressed]="italic()" (click)="italic.set(!italic())">
+    Italic
+  </button>
+</div>
+<p [style.font-weight]="bold() ? 700 : 400" [style.font-style]="italic() ? 'italic' : 'normal'">
+  Course preview text
+</p>

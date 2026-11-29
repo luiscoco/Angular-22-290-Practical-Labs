@@ -1,0 +1,7 @@
+<h2>Runtime translation comparison</h2>
+<button (click)="change('en')">English</button><button (click)="change('es')">Español</button>
+<section>
+  <h3>{{ 'course.title' | translate }}</h3>
+  <button>{{ 'course.start' | translate }}</button>
+</section>
+<p>The previous lesson uses build-time Angular i18n; this example uses ngx-translate at runtime.</p>

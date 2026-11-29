@@ -1,0 +1,4 @@
+<h2>Optional selection</h2>
+<button (click)="selected.set({ name: 'Book' })">Select</button
+><button (click)="selected.set(null)">Clear</button>
+<p>{{ selected()?.name ?? 'Nothing selected' }}</p>

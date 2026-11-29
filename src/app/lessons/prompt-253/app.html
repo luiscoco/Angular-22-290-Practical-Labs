@@ -1,0 +1,8 @@
+<h2>Projection boundary ownership</h2>
+<button (click)="state.fail.set(false)">Repair projected child condition</button>
+@boundary {
+  <projection-shell><boundary-risky-child-253 /></projection-shell>
+} @error {
+  <p role="alert">Declaring-view boundary caught the projected error.</p>
+  <button (click)="$reset()">Retry projected view</button>
+}

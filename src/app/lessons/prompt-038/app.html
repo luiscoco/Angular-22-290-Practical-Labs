@@ -1,0 +1,5 @@
+<h2>Component lifetime</h2>
+<button (click)="visible.set(!visible())">Mount / destroy child</button>
+@if (visible()) {
+  <lifecycle-child />
+}

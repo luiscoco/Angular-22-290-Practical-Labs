@@ -1,0 +1,5 @@
+<h2>Auxiliary route outlet</h2>
+<a [routerLink]="[{ outlets: { help: ['help'] } }]">Open help</a> |
+<a [routerLink]="[{ outlets: { help: null } }]">Close help</a>
+<p>The main lesson stays visible.</p>
+<router-outlet name="help" />

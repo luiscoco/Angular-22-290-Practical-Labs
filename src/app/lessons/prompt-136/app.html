@@ -1,0 +1,9 @@
+<h2>Dynamic form collection</h2>
+<button (click)="add()">Add line</button>
+@for (control of items.controls; track control; let i = $index) {
+  <section>
+    <label>Line {{ i + 1 }} <input [formControl]="control" /></label
+    ><button (click)="remove(i)">Remove line {{ i + 1 }}</button>
+  </section>
+}
+<pre>{{ items.getRawValue() | json }}</pre>

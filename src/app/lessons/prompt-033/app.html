@@ -1,0 +1,3 @@
+<h2>Typed component output</h2>
+<order-button (ordered)="receipt.set($event)" />
+<pre>{{ receipt() | json }}</pre>

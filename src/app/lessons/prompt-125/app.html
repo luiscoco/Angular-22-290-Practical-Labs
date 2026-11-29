@@ -1,0 +1,9 @@
+<h2>Choose a concurrency policy</h2>
+<select [ngModel]="mode()" (ngModelChange)="mode.set($event)">
+  <option>switchMap</option>
+  <option>mergeMap</option>
+  <option>concatMap</option>
+  <option>exhaustMap</option></select
+><button (click)="send()">Start 700ms job</button>
+<p>Sent: {{ sent() }}</p>
+<p>Completed: {{ completed() | json }}</p>

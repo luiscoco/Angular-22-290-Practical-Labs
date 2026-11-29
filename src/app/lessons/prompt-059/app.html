@@ -1,0 +1,4 @@
+<h2>Signal to Observable</h2>
+<input aria-label="Query" [ngModel]="query()" (ngModelChange)="query.set($event)" />
+<p>Immediate Signal: {{ query() }}</p>
+<p>Debounced Observable: {{ changes | async }}</p>

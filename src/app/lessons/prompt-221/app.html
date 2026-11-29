@@ -1,0 +1,8 @@
+<h2 i18n="Lesson heading@@i18nHeading">Build-time translated lesson</h2>
+<p>{{ greeting }}, {{ name() }}</p>
+<label i18n="Student label@@studentLabel"
+  >Student name<input [ngModel]="name()" (ngModelChange)="name.set($event)"
+/></label>
+<p i18n="Build explanation@@buildExplanation">
+  Run the Spanish localized build to see translated messages.
+</p>

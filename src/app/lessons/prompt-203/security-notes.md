@@ -1,0 +1,1 @@
+Run npm run build, then npm run serve:secure. Open http://localhost:4400/prompt-203 and inspect the document response Content-Security-Policy header. The server creates a fresh cryptographic nonce for each document and writes ngCspNonce on app-root. External CSS and JavaScript are self-hosted. Do not copy the displayed placeholder nonce into production.

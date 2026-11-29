@@ -1,0 +1,11 @@
+<h2>Composed form schemas</h2>
+<label
+  ><input type="checkbox" [checked]="data().business" (change)="toggle()" />Business
+  registration</label
+><label>Tax ID<input [formField]="fields.taxId" /></label>
+<p>Tax ID invalid: {{ fields.taxId().invalid() }}</p>
+@for (contact of data().contacts; track $index) {
+  <label>Contact {{ $index + 1 }} email<input [formField]="fields.contacts[$index].email" /></label>
+}
+<button (click)="add()">Add contact</button>
+<p role="status">Form valid: {{ fields().valid() }}</p>

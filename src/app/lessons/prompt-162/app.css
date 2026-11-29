@@ -1,0 +1,9 @@
+.shell {
+  height: 330px;
+}
+mat-sidenav {
+  width: 180px;
+}
+mat-sidenav-content {
+  padding: 12px;
+}

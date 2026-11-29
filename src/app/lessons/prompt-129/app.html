@@ -1,0 +1,6 @@
+<h2>Subscription lifetime</h2>
+<button (click)="visible.set(!visible())">Mount / destroy observer</button>
+@if (visible()) {
+  <rx-timer />
+}
+<p>Observed ticks: {{ log.ticks() }}</p>

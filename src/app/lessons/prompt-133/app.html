@@ -1,0 +1,8 @@
+<h2>Synchronous validation feedback</h2>
+<label>Email <input [formControl]="email" /></label>
+@if (email.touched && email.hasError('required')) {
+  <p role="alert">Email is required.</p>
+} @else if (email.touched && email.hasError('email')) {
+  <p role="alert">Email format is invalid.</p>
+}
+<p>Valid: {{ email.valid }}</p>

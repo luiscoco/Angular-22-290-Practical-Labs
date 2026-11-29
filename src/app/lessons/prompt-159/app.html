@@ -1,0 +1,8 @@
+<h2>NgRx SignalStore product feature</h2>
+<input aria-label="Product name" [ngModel]="name()" (ngModelChange)="name.set($event)" /><button
+  (click)="store.add(name())"
+>
+  Add through store action
+</button>
+<p>Product count: {{ store.count() }}</p>
+<pre>{{ store.products() | json }}</pre>

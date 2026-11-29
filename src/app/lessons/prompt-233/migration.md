@@ -1,0 +1,1 @@
+In a clean legacy checkout run npx ng generate @angular/core:standalone. Follow the schematic phases: convert declarations, remove unnecessary NgModules, switch bootstrap. Rebuild and test between phases. This workspace contains the actual runnable standalone result, not a downgraded Angular runtime.

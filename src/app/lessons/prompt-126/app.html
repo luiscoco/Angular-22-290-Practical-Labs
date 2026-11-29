@@ -1,0 +1,6 @@
+<h2>Continuous combination versus finite batch</h2>
+<button (click)="first.next(first.value + 1)">First source: {{ first.value }}</button
+><button (click)="second.next(second.value + 1)">Second source: {{ second.value }}</button>
+<p>combineLatest sum: {{ combined() }}</p>
+<button (click)="run()">Run forkJoin batch</button>
+<pre>{{ batch() | json }}</pre>

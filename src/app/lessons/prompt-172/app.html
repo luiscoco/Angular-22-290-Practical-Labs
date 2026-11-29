@@ -1,0 +1,44 @@
+<h2>Accessible autocomplete</h2>
+<label
+  >City
+  <input
+    ngCombobox
+    #origin
+    #combo="ngCombobox"
+    aria-label="City"
+    [(value)]="query"
+    [(expanded)]="open"
+    (click)="open.set(true)"
+  />
+</label>
+<ng-template
+  [cdkConnectedOverlay]="{ origin, usePopover: 'inline', matchWidth: true }"
+  [cdkConnectedOverlayOpen]="open()"
+>
+  <ng-template ngComboboxPopup [combobox]="combo">
+    <div class="popup">
+      @if (!options().length) {
+        <p role="status">No matching cities.</p>
+      }
+      <div
+        ngListbox
+        ngComboboxWidget
+        #list="ngListbox"
+        class="options"
+        aria-label="City suggestions"
+        focusMode="activedescendant"
+        [selectionMode]="mode()"
+        [tabindex]="-1"
+        [activeDescendant]="list.activeDescendant()"
+        [(value)]="selected"
+        (click)="commit()"
+        (keydown.enter)="commit()"
+      >
+        @for (city of options(); track city) {
+          <div ngOption [value]="city" [label]="city">{{ city }}</div>
+        }
+      </div>
+    </div>
+  </ng-template>
+</ng-template>
+<p>Selected: {{ selected() | json }}</p>

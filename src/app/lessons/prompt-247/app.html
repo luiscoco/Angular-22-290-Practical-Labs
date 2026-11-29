@@ -1,0 +1,12 @@
+<h2>Nonblocking route resource</h2>
+@if (course().isLoading()) {
+  <p role="status">Course is loading after activation...</p>
+}
+@if (course().error()) {
+  <p role="alert">The course could not load.</p>
+}
+@if (course().hasValue()) {
+  <p>{{ course().value()?.name }}</p>
+}
+<a routerLink="/prompt-247/signals">Successful request</a> |
+<a routerLink="/prompt-247/error">Controlled failure</a>

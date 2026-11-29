@@ -1,0 +1,7 @@
+<h2>Nested and dynamic Signal fields</h2>
+<label>City <input [formField]="fields.shipping.city" /></label>
+@for (row of fields.items; track row; let i = $index) {
+  <label>Item {{ i + 1 }} <input [formField]="row.name" /></label>
+}
+<button (click)="add()">Add order line</button>
+<pre>{{ data() | json }}</pre>

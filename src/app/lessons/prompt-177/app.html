@@ -1,0 +1,11 @@
+<h2>Lazy accordion content</h2>
+<div ngAccordionGroup>
+  <h3><button ngAccordionTrigger [panel]="first">Signals lesson</button></h3>
+  <div ngAccordionPanel #first="ngAccordionPanel">
+    <ng-template ngAccordionContent><p>A Signal holds reactive state.</p></ng-template>
+  </div>
+  <h3><button ngAccordionTrigger [panel]="second">Routing lesson</button></h3>
+  <div ngAccordionPanel #second="ngAccordionPanel">
+    <ng-template ngAccordionContent><p>The router activates a view from a URL.</p></ng-template>
+  </div>
+</div>

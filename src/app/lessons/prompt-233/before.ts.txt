@@ -1,0 +1,2 @@
+@Component({selector:'legacy-counter',standalone:false,template:'<button (click)="count=count+1">{{count}}</button>'}) export class LegacyCounter{count=0;}
+@NgModule({declarations:[LegacyCounter],imports:[CommonModule],exports:[LegacyCounter]}) export class CounterModule{}

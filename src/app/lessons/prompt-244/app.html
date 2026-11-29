@@ -1,0 +1,7 @@
+<h2>Programmatic host directive</h2>
+<label
+  >Highlight color<input
+    type="color"
+    [ngModel]="color()"
+    (ngModelChange)="color.set($event)" /></label
+><button (click)="create()">Create decorated card</button><ng-container #slot />

@@ -1,0 +1,5 @@
+<h2>Multi-provider formatting plugins</h2>
+<label>Source text<input [ngModel]="text()" (ngModelChange)="text.set($event)" /></label>
+@for (item of output(); track item.name) {
+  <p>{{ item.name }}: {{ item.value }}</p>
+}

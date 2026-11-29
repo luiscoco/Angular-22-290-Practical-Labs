@@ -1,0 +1,91 @@
+# Prompt 110: Navigation UX
+
+Implement scroll restoration and accessible transitions between routes.
+
+## Run this example
+
+From the workspace root:
+
+```powershell
+npm ci
+npm start
+```
+
+Open **http://localhost:4200/prompt-110**. Run `npm run api` in another terminal for examples that call `/api`.
+
+## What students should observe
+
+The anchor reaches the details section and focus/scroll behavior remains usable with the keyboard.
+
+![Application output](../../../../docs/screenshots/prompt-110.png)
+
+## Concepts explained through this application
+
+- **Scroll restoration**: Preserve navigation position.
+- **Focus**: Move to activated main content.
+- **Accessibility**: Maintain keyboard context.
+
+The application configures withInMemoryScrolling for anchors and position restoration. Its shell focuses the target after navigation with preventScroll, so focus management does not undo the router’s scrolling.
+
+### Working TypeScript
+
+This is the example component source.
+
+```typescript
+import { Component } from '@angular/core';
+import { RouterLink } from '@angular/router';
+
+@Component({
+  selector: 'app-prompt-110',
+  standalone: true,
+  imports: [RouterLink],
+  providers: [],
+
+  templateUrl: './app.html',
+  styleUrl: './app.css',
+})
+export class Example {}
+```
+
+### Working template
+
+```html
+<h2>Accessible navigation and scrolling</h2>
+<a [routerLink]="[]" fragment="lesson-details">Jump to details</a>
+<div style="height:65vh"><p>Scroll space makes the anchor behavior observable.</p></div>
+<section id="lesson-details" tabindex="-1">
+  <h3>Lesson details</h3>
+  <p>Navigation restores scroll state and focuses an appropriate destination.</p>
+</section>
+```
+
+## Try it step by step
+
+1. Activate the details anchor with the keyboard.
+2. Navigate elsewhere and use Back.
+3. Inspect the focused element and restored scroll position.
+
+## Verify and experiment
+
+Run `npm run build` for Angular and template type checking. Run `npm test -- --watch=false` for the workspace tests. The steps above are the manual acceptance criteria for this example.
+
+## Common mistakes
+
+- Adding motion without considering reduced-motion preferences.
+- Copying a fragment without its stated setup.
+- Skipping the described edge-case check.
+
+## Source files
+
+- [Component](app.ts)
+- [Template](app.html)
+- [Styles](app.css)
+
+## Framework wiring
+
+The [workspace routes](../../app.routes.ts) lazy-load this example and define any lesson-specific child routes. The [application configuration](../../app.config.ts) supplies shared router and HTTP providers. API examples use the [local classroom server](../../../../tools/api.mjs). Return to the [workspace guide](../../../../README.md) for setup and verification.
+
+## Primary references
+
+- https://angular.dev/guide/routing
+- https://angular.dev/guide/routing/define-routes

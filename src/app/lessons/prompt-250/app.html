@@ -1,0 +1,5 @@
+<h2>Refresh route-owned data</h2>
+<p>{{ course().name }}</p>
+<button (click)="refresh()">Refresh course resource</button>
+<p>Accepted refresh requests: {{ refreshes() }}</p>
+<p>The URL stays unchanged. Inspect the additional request in Network.</p>

@@ -1,0 +1,7 @@
+<h2>Keyboard menu bar</h2>
+<div ngMenuBar aria-label="Course actions">
+  <button ngMenuItem value="new" (click)="action.set('New course')">New</button
+  ><button ngMenuItem value="save" (click)="action.set('Saved course')">Save</button
+  ><button ngMenuItem value="export" (click)="action.set('Exported course')">Export</button>
+</div>
+<p role="status">{{ action() }}</p>

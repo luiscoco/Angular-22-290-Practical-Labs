@@ -1,0 +1,4 @@
+<h2>Effect for an external side effect</h2>
+<button (click)="theme.set('dark')">Dark</button><button (click)="theme.set('light')">Light</button>
+<p>State: {{ theme() }}</p>
+<p role="status">{{ applied() }}</p>

@@ -1,0 +1,4 @@
+<h2>Typed event handlers</h2>
+<button (click)="clicks.update(increment)">Clicks: {{ clicks() }}</button
+><label>Type here <input (keydown)="onKey($event)" /></label>
+<p>Last key: {{ key() }}</p>

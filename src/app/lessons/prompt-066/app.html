@@ -1,0 +1,9 @@
+<h2>HTTP resource</h2>
+<button (click)="tags.reload()">Refresh</button>
+@if (tags.isLoading()) {
+  <p>Loading tags...</p>
+} @else if (tags.error()) {
+  <p role="alert">Start npm run api, then refresh.</p>
+} @else if (tags.hasValue()) {
+  <pre>{{ tags.value() | json }}</pre>
+}

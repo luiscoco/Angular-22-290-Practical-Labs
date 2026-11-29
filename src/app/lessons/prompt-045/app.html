@@ -1,0 +1,9 @@
+<h2>Identity-preserving list</h2>
+<button (click)="reverse()">Reverse order</button>
+@for (item of items(); track item.id) {
+  <section>
+    <label>{{ item.id }} <input [value]="item.name" /></label>
+  </section>
+} @empty {
+  <p>No students.</p>
+}

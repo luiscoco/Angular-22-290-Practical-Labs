@@ -1,0 +1,8 @@
+<h2>Strict template contract</h2>
+<button (click)="user.set({ profile: { name: 'Ada' } })">Load user</button
+><button (click)="user.set(null)">Clear</button>
+@if (user(); as current) {
+  <p>{{ current.profile.name }}</p>
+} @else {
+  <p>No loaded user</p>
+}

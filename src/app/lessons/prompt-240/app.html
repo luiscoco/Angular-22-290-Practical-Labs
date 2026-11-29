@@ -1,0 +1,18 @@
+<h2>Multi-tenant capstone dashboard</h2>
+<button (click)="login()">Sign in as classroom instructor</button
+><label
+  >Tenant<select [ngModel]="tenant()" (ngModelChange)="tenant.set($event)">
+    <option>alpha</option>
+    <option>beta</option>
+  </select></label
+><button (click)="load()">Load tenant dashboard</button>
+<pre>{{ data() | json }}</pre>
+<label>Project draft<input [formField]="fields.project" /></label
+><button [disabled]="fields().invalid()" (click)="save()">Save tenant project</button
+><button (click)="connect()">Connect real-time updates</button>
+<ul>
+  @for (event of events(); track $index) {
+    <li>{{ event }}</li>
+  }
+</ul>
+<p role="status">{{ status() }}</p>

@@ -1,0 +1,1 @@
+Run ng generate @angular/core:control-flow in a clean legacy checkout. Review stable tracking keys and empty branches. Rebuild strict templates and test list reordering, identity and conditional lifecycle behavior.

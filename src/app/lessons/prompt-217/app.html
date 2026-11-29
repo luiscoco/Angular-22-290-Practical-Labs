@@ -1,0 +1,5 @@
+<h2>Harness-stable Material interaction</h2>
+<mat-checkbox [checked]="accepted()" (change)="accepted.set($event.checked)"
+  >Accept course terms</mat-checkbox
+>
+<p>Accepted: {{ accepted() }}</p>

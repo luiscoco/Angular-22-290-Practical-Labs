@@ -1,0 +1,6 @@
+<h2>Configured HTTP client</h2>
+<button (click)="load()">Load profile</button>
+@if (error()) {
+  <p role="alert">{{ error() }}</p>
+}
+<pre>{{ user() | json }}</pre>

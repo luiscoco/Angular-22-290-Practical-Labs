@@ -1,0 +1,5 @@
+<h2>CSRF token agreement</h2>
+<button (click)="seed()">Issue XSRF cookie</button
+><button (click)="submit()">Submit protected update</button>
+<p role="status">{{ result() }}</p>
+<p>Inspect the same-origin POST: Angular copies XSRF-TOKEN into X-XSRF-TOKEN.</p>

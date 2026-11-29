@@ -1,0 +1,8 @@
+<h2>Asynchronous resource</h2>
+<p>Status: {{ course.status() }}</p>
+@if (course.isLoading()) {
+  <p role="status">Loading...</p>
+}
+@if (course.hasValue()) {
+  <h3>{{ course.value().title }}</h3>
+}

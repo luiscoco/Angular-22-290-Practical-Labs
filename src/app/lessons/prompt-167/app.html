@@ -1,0 +1,16 @@
+<h2>Kanban drag and drop</h2>
+<button (click)="completeFirst()">Keyboard alternative: complete first task</button>
+<div cdkDropListGroup class="board">
+  <section cdkDropList [cdkDropListData]="todo" (cdkDropListDropped)="drop($event)">
+    <h3>To do</h3>
+    @for (task of todo; track task) {
+      <div class="task" cdkDrag>{{ task }}</div>
+    }
+  </section>
+  <section cdkDropList [cdkDropListData]="done" (cdkDropListDropped)="drop($event)">
+    <h3>Done</h3>
+    @for (task of done; track task) {
+      <div class="task" cdkDrag>{{ task }}</div>
+    }
+  </section>
+</div>

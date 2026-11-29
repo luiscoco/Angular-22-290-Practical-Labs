@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en-US" datatype="plaintext" original="ng2.template" target-language="es">
+    <body>
+      <trans-unit id="i18nHeading" datatype="html">
+        <source>Build-time translated lesson</source>
+        <target>Lección traducida durante la compilación</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/lessons/prompt-221/app.html</context>
+          <context context-type="linenumber">1,2</context>
+        </context-group>
+        <note priority="1" from="description">Lesson heading</note>
+      </trans-unit>
+      <trans-unit id="studentLabel" datatype="html">
+        <source>Student name<x id="TAG_INPUT" ctype="x-input" equiv-text="&lt;input [ngModel]=&quot;name()&quot; (ngModelChange)=&quot;name.set($event)&quot; /&gt;" />
+        </source>
+        <target>Nombre del estudiante<x id="TAG_INPUT" ctype="x-input" equiv-text="&lt;input [ngModel]=&quot;name()&quot; (ngModelChange)=&quot;name.set($event)&quot; /&gt;" />
+        </target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/lessons/prompt-221/app.html</context>
+          <context context-type="linenumber">4,6</context>
+        </context-group>
+        <note priority="1" from="description">Student label</note>
+      </trans-unit>
+      <trans-unit id="buildExplanation" datatype="html">
+        <source> Run the Spanish localized build to see translated messages.
+</source>
+        <target> Ejecuta la compilación en español para ver los mensajes traducidos.
+</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/lessons/prompt-221/app.html</context>
+          <context context-type="linenumber">7,9</context>
+        </context-group>
+        <note priority="1" from="description">Build explanation</note>
+      </trans-unit>
+      <trans-unit id="courseGreeting" datatype="html">
+        <source>Welcome to Angular</source>
+        <target>Bienvenido a Angular</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/lessons/prompt-221/app.ts</context>
+          <context context-type="linenumber">15</context>
+        </context-group>
+        <note priority="1" from="description">Course greeting</note>
+      </trans-unit>
+      <trans-unit id="lessonPlural" datatype="html">
+        <source> Course: <x id="ICU" equiv-text="{count(), plural, =0 {No lessons} =1 {One lesson} other {{{count()}} lessons}}" xid="4309703714449511596" />
+        </source>
+        <target> Curso: <x id="ICU" equiv-text="{count(), plural, =0 {No lessons} =1 {One lesson} other {{{count()}} lessons}}" xid="4309703714449511596" />
+        </target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/lessons/prompt-222/app.html</context>
+          <context context-type="linenumber">16,19</context>
+        </context-group>
+        <note priority="1" from="description">Lesson plural</note>
+      </trans-unit>
+      <trans-unit id="6798080170468266398" datatype="html">
+        <source>{VAR_PLURAL, plural, =0 {No lessons} =1 {One lesson} other {<x id="INTERPOLATION" /> lessons}}</source>
+        <target>{VAR_PLURAL, plural, =0 {Ninguna lección} =1 {Una lección} other {<x id="INTERPOLATION" /> lecciones}}</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/lessons/prompt-222/app.html</context>
+          <context context-type="linenumber">17,19</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

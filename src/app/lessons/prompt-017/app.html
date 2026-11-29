@@ -1,0 +1,5 @@
+<h2>Functional data pipeline</h2>
+<p>Input: {{ prices() | json }}</p>
+<p>Filtered and doubled: {{ affordable() | json }}</p>
+<p>Total: {{ total() }}</p>
+<button (click)="prices.update(addPrice)">Add 8</button>

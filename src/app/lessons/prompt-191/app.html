@@ -1,0 +1,16 @@
+<h2>Three defer triggers</h2>
+@defer (on idle) {
+  <deferred-summary />
+}
+<div style="height: 60vh">Scroll to the viewport-triggered chart.</div>
+@defer (on viewport) {
+  <deferred-chart />
+} @placeholder {
+  <section>Chart placeholder</section>
+}
+<button #trigger>Show details</button>
+@defer (on interaction(trigger)) {
+  <deferred-details />
+} @placeholder {
+  <p>Details are available on demand.</p>
+}

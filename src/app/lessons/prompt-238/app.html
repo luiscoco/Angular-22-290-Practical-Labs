@@ -1,0 +1,8 @@
+<h2>Isolated experimental WebMCP</h2>
+<button (click)="activate()">Activate read-only experiment</button>
+<p role="status">{{ status() }}</p>
+<pre>{{ courses() | json }}</pre>
+<p>
+  No production feature depends on this optional API. Inspect browser WebMCP tooling only when the
+  API is available.
+</p>

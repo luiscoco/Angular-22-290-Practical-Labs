@@ -1,0 +1,4 @@
+<h2>Derived input state</h2>
+<input aria-label="Name" [ngModel]="name()" (ngModelChange)="name.set($event)" /><derived-name
+  [name]="name()"
+/>

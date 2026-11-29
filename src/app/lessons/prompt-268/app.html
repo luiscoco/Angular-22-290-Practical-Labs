@@ -1,0 +1,10 @@
+<h2>Matched route with a missing outlet</h2>
+<a routerLink="child">Match child route</a
+><button (click)="inspect()">Inspect active child snapshot</button
+><button (click)="outlet.set(true)">Restore missing router outlet</button>
+<pre>{{ tree() }}</pre>
+@if (outlet()) {
+  <router-outlet />
+} @else {
+  <p>The intentional parent bug omits the child outlet.</p>
+}

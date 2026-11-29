@@ -1,0 +1,8 @@
+<h2>Writable linked state</h2>
+<select [ngModel]="selected()" (ngModelChange)="selected.set($event)">
+  @for (option of options(); track option) {
+    <option>{{ option }}</option>
+  }
+</select>
+<p>Selected: {{ selected() }}</p>
+<button (click)="options.set(['Course', 'Workbook'])">Replace options</button>

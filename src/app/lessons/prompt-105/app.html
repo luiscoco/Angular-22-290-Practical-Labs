@@ -1,0 +1,5 @@
+<h2>Unsaved-change guard</h2>
+<label>Draft <textarea (input)="dirty.set(true)"></textarea></label>
+<p>Unsaved: {{ dirty() }}</p>
+<button (click)="dirty.set(false)">Save locally</button
+><a routerLink="/prompt-001">Leave this example</a>

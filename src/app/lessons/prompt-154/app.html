@@ -1,0 +1,8 @@
+<h2>Derived selectors</h2>
+<input aria-label="Filter products" [ngModel]="query()" (ngModelChange)="query.set($event)" />
+<ul>
+  @for (item of visible(); track item.id) {
+    <li>{{ item.name }} — {{ item.price }}</li>
+  }
+</ul>
+<p>Visible total: {{ total() }}</p>

@@ -1,0 +1,8 @@
+<h2>Inspect an Angular upgrade target</h2>
+<p>Running Angular: {{ current }}</p>
+<button (click)="inspect()">Inspect installed compatibility report</button>
+<pre>{{ report() | json }}</pre>
+<p>
+  Run npm run upgrade:inspect to regenerate evidence from installed package metadata. Review
+  docs/upgrade-21-to-22.md before applying ng update to a legacy checkout.
+</p>

@@ -1,0 +1,20 @@
+<h2>Agent skill exercise brief</h2>
+<label
+  >Official skill<select [ngModel]="skill()" (ngModelChange)="skill.set($event)">
+    <option>angular-developer</option>
+    <option>angular-new-app</option>
+  </select></label
+>
+<pre>{{ command() }}</pre>
+<label
+  >Reviewable task<textarea [ngModel]="task()" (ngModelChange)="task.set($event)"></textarea>
+</label>
+<section>
+  <h3>Review criteria</h3>
+  <p>{{ task() }}</p>
+  <ul>
+    <li>Use the installed framework version.</li>
+    <li>Check accessibility and strict template compilation.</li>
+    <li>Run focused behavioral tests and inspect the diff.</li>
+  </ul>
+</section>

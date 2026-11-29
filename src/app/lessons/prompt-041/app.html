@@ -1,0 +1,3 @@
+<h2>Safe interpolation</h2>
+<label>Message <input [ngModel]="message()" (ngModelChange)="message.set($event)" /></label>
+<p>{{ message() }}</p>

@@ -1,0 +1,7 @@
+<h2>Optimistic mutation with rollback</h2>
+<label
+  ><input type="checkbox" [ngModel]="fail()" (ngModelChange)="fail.set($event)" /> Fail the next
+  save</label
+><button [disabled]="saving()" (click)="toggle()">{{ liked() ? 'Unlike' : 'Like' }}</button>
+<p>Liked: {{ liked() }}; Saving: {{ saving() }}</p>
+<p role="status">{{ message() }}</p>

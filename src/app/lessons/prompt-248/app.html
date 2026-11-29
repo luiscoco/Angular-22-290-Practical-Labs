@@ -1,0 +1,5 @@
+<h2>Selective reactive route parameters</h2>
+<p>{{ course().name }}</p>
+<a [routerLink]="[]" [queryParams]="{ panel: 'notes' }">Change unrelated panel query</a> |
+<a routerLink="/prompt-248/routing">Change tracked course ID</a>
+<p>Inspect Network: changing only panel does not refetch the course.</p>

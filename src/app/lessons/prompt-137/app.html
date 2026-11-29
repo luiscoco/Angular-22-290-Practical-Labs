@@ -1,0 +1,6 @@
+<h2>Unified form events</h2>
+<form [formGroup]="profile">
+  <label>Name <input formControlName="name" /></label
+  ><button type="button" (click)="profile.reset()">Reset</button>
+</form>
+<pre>{{ events() | json }}</pre>

@@ -1,0 +1,6 @@
+<h2>Required Signal input</h2>
+<input
+  aria-label="Course title"
+  [ngModel]="title()"
+  (ngModelChange)="title.set($event)"
+/><signal-course [title]="title()" />

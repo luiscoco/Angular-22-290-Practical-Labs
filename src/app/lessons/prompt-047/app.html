@@ -1,0 +1,9 @@
+<h2>Local template calculation</h2>
+<label
+  >Discount <input type="number" [ngModel]="discount()" (ngModelChange)="discount.set($event)"
+/></label>
+
+@let net = subtotal() - discount();
+<p>Net: {{ net }}</p>
+<p>Tax: {{ net * 0.2 }}</p>
+<strong>Total: {{ net * 1.2 }}</strong>

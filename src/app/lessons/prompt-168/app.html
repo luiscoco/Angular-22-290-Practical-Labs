@@ -1,0 +1,7 @@
+<h2>Virtualized data window</h2>
+<p>Logical rows: {{ rows.length }}</p>
+<cdk-virtual-scroll-viewport itemSize="48" class="viewport"
+  ><div *cdkVirtualFor="let row of rows; trackBy: trackId" class="row">
+    {{ row.name }}
+  </div></cdk-virtual-scroll-viewport
+>

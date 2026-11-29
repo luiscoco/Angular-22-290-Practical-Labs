@@ -1,0 +1,10 @@
+<h2>Validation and update timing</h2>
+<form [formGroup]="form" (ngSubmit)="submitted.set(form.getRawValue())">
+  <label>Change <input formControlName="change" /></label
+  ><label>Blur <input formControlName="blur" /></label
+  ><label>Submit <input formControlName="submit" /></label><button>Submit</button>
+</form>
+<h3>Committed control values</h3>
+<pre>{{ values() | json }}</pre>
+<h3>Submitted</h3>
+<pre>{{ submitted() | json }}</pre>

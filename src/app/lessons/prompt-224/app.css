@@ -1,0 +1,12 @@
+.actions {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+section {
+  border-inline-start: 5px solid #7c3aed;
+  padding-inline: 24px;
+}
+input {
+  margin-inline-start: 12px;
+}

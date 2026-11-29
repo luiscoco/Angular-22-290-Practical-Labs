@@ -1,0 +1,5 @@
+<h2>Enter and leave motion</h2>
+<button (click)="visible.set(!visible())">Toggle content</button>
+@if (visible()) {
+  <section animate.enter="enter" animate.leave="leave">Animated learning panel</section>
+}

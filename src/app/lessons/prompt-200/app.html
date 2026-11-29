@@ -1,0 +1,10 @@
+<h2>Observe real Core Web Vitals</h2>
+<button (click)="slowInteraction()">Simulate a slow interaction</button
+><button (click)="lateShift()">Schedule an unreserved insertion</button>
+@if (banner()) {
+  <section style="height: 110px">A deliberately late layout insertion</section>
+}
+<p>Interactions: {{ clicks() }}</p>
+<p>LCP (ms): {{ metrics.lcp() ?? 'Pending' }}</p>
+<p>INP (ms): {{ metrics.inp() ?? 'Pending' }}</p>
+<p>CLS (unitless): {{ metrics.cls() ?? 'Pending' }}</p>

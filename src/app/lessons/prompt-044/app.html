@@ -1,0 +1,11 @@
+<h2>Conditional views</h2>
+<button (click)="state.set('loading')">Loading</button
+><button (click)="state.set('ready')">Ready</button
+><button (click)="state.set('idle')">Reset</button>
+@if (state() === 'loading') {
+  <p role="status">Loading courses...</p>
+} @else if (state() === 'ready') {
+  <section>Courses are ready.</section>
+} @else {
+  <p>Choose a state.</p>
+}

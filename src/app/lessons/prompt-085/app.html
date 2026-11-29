@@ -1,0 +1,5 @@
+<h2>Formatting pipes</h2>
+<label>Price <input type="number" [ngModel]="price()" (ngModelChange)="price.set($event)" /></label>
+<p>{{ price() | currency: 'EUR' }}</p>
+<p>{{ price() | number: '1.2-2' }}</p>
+<p>{{ date | date: 'longDate' : 'UTC' }}</p>

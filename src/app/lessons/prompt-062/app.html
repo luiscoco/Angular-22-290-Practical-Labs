@@ -1,0 +1,10 @@
+<h2>Resource parameters and idle state</h2>
+<select [ngModel]="id()" (ngModelChange)="id.set($event || undefined)">
+  <option value="">No course</option>
+  <option value="signals">Signals</option>
+  <option value="routing">Routing</option>
+</select>
+<p>Status: {{ course.status() }}</p>
+@if (course.hasValue()) {
+  <p>{{ course.value().title }}</p>
+}

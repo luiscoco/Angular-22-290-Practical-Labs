@@ -1,0 +1,8 @@
+<h2>Declarative schema validation</h2>
+<label>Email <input [formField]="fields.email" /></label
+><label>Age <input type="number" [formField]="fields.age" /></label
+><label>Three-letter code <input [formField]="fields.code" /></label>
+<p>Form valid: {{ fields().valid() }}</p>
+<pre>{{ fields.email().errors() | json }}</pre>
+<pre>{{ fields.age().errors() | json }}</pre>
+<pre>{{ fields.code().errors() | json }}</pre>

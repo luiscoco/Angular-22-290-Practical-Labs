@@ -1,0 +1,18 @@
+<h2>Predictable load transitions</h2>
+<button (click)="load()">Load success</button><button (click)="load(true)">Load failure</button>
+
+@let current = state();
+@switch (current.kind) {
+  @case ('idle') {
+    <p>Idle</p>
+  }
+  @case ('loading') {
+    <p role="status">Loading...</p>
+  }
+  @case ('success') {
+    <pre>{{ current.items | json }}</pre>
+  }
+  @case ('error') {
+    <p role="alert">{{ current.message }}</p>
+  }
+}

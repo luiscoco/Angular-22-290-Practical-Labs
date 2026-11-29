@@ -1,0 +1,7 @@
+<h2>Reusable action control</h2>
+<save-action label="Save draft" (saved)="saved.update(increment)" /><save-action
+  label="Publish"
+  [disabled]="true"
+  (saved)="saved.update(increment)"
+/>
+<p>Completed actions: {{ saved() }}</p>

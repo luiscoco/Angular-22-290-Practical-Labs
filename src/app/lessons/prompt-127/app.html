@@ -1,0 +1,6 @@
+<h2>Share one HTTP stream</h2>
+<p>Source subscriptions: {{ requests() }}</p>
+<p>First: {{ first() | json }}</p>
+<p>Second: {{ second() | json }}</p>
+<button (click)="subscribeLater()">Subscribe after completion</button>
+<p>Later: {{ third() | json }}</p>

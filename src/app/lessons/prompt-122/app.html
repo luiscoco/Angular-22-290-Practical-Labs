@@ -1,0 +1,9 @@
+<h2>Subject and current-value semantics</h2>
+<button (click)="send()">Send a message</button
+><button (click)="observing.set(!observing())">Toggle subscribers</button>
+@if (observing()) {
+  <p>Subject: {{ broadcast | async }}</p>
+  <p>BehaviorSubject: {{ latest | async }}</p>
+} @else {
+  <p>No active template subscribers.</p>
+}

@@ -1,0 +1,13 @@
+<h2>Direction-aware course card</h2>
+<button (click)="rtl.set(!rtl())">Use RTL: {{ rtl() }}</button>
+<section [dir]="direction()">
+  <h3>{{ rtl() ? 'دورة أنجولار' : 'Angular course' }}</h3>
+  <label
+    >{{ rtl() ? 'اسم الطالب' : 'Student name' }}<input [value]="rtl() ? 'آدا' : 'Ada'"
+  /></label>
+  <div class="actions">
+    <button>{{ rtl() ? 'التالي' : 'Next' }}</button><span aria-hidden="true">{{
+      rtl() ? '←' : '→'
+    }}</span>
+  </div>
+</section>

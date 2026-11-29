@@ -1,0 +1,6 @@
+<h2>Attribute directive</h2>
+<select [ngModel]="color()" (ngModelChange)="color.set($event)">
+  <option value="#fef3c7">Yellow</option>
+  <option value="#dcfce7">Green</option>
+</select>
+<section [courseHighlight]="color()">The existing host receives behavior.</section>

@@ -1,0 +1,8 @@
+<h2>Angular XSS defenses</h2>
+<label
+  >Untrusted text<textarea [ngModel]="payload()" (ngModelChange)="payload.set($event)"></textarea>
+</label>
+<h3>Interpolation treats it as text</h3>
+<p>{{ payload() }}</p>
+<h3>Sanitized HTML binding</h3>
+<div [innerHTML]="payload()"></div>

@@ -1,0 +1,3 @@
+<h2>Custom structural view</h2>
+<button (click)="allowed.set(!allowed())">Toggle</button>
+<section *courseIf="allowed()">Conditional teaching content</section>

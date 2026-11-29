@@ -1,0 +1,12 @@
+<h2>UI permissions and server authority</h2>
+<label
+  >Classroom role<select [ngModel]="role()" (ngModelChange)="role.set($event)">
+    <option>viewer</option>
+    <option>instructor</option>
+  </select></label
+><button (click)="login()">Set classroom session</button>
+@if (role() === 'instructor') {
+  <button (click)="remove()">Authorized UI action</button>
+}
+<button (click)="remove()">Attempt direct API deletion</button>
+<p role="status">{{ result() }}</p>

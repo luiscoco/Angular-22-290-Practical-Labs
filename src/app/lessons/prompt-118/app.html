@@ -1,0 +1,5 @@
+<h2>Upload progress</h2>
+<label
+  >PNG or JPEG <input type="file" accept="image/png,image/jpeg" (change)="upload($event)" /></label
+><progress max="100" [value]="progress()"></progress>
+<p>{{ progress() }}% — {{ result() }}</p>

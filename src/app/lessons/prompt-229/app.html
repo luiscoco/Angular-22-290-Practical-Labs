@@ -1,0 +1,12 @@
+<h2>Deployment artifact rehearsal</h2>
+<label
+  >Rendering target<select [ngModel]="kind()" (ngModelChange)="kind.set($event)">
+    <option value="csr">CSR/static hosting</option>
+    <option value="ssr">SSR Node runtime</option>
+  </select></label
+>
+<pre>{{ command() }}</pre>
+<p>
+  The supplied Dockerfiles, static route fallback and health probes package the real applications.
+  Run locally before connecting your chosen cloud account.
+</p>

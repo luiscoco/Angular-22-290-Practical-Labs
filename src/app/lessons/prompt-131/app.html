@@ -1,0 +1,11 @@
+<h2>Template-driven form</h2>
+<form #registration="ngForm" (ngSubmit)="save()">
+  <label
+    >Email <input name="email" [(ngModel)]="email" required email #emailControl="ngModel"
+  /></label>
+  @if (emailControl.touched && emailControl.invalid) {
+    <p role="alert">Enter a valid email.</p>
+  }
+  <button [disabled]="registration.invalid">Save</button>
+</form>
+<p>Saved: {{ saved() }}</p>

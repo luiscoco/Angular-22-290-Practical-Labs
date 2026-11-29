@@ -1,0 +1,8 @@
+<h2>Reactive and Signal Forms under test</h2>
+<label>Reactive email<input [formControl]="email" /></label>
+<p>Valid email: {{ email.valid }}</p>
+<label>Asynchronously checked username<input [formControl]="username" /></label>
+<p>Username status: {{ usernameStatus() }}</p>
+<p>Try taken to exercise asynchronous rejection.</p>
+<label>Signal name<input [formField]="fields.name" /></label>
+<p>Valid name: {{ fields.name().valid() }}</p>

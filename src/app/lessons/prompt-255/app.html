@@ -1,0 +1,10 @@
+<h2>Report caught view failures</h2>
+<p>Caught boundary reports: {{ errors.caught() }}</p>
+<p>Unhandled reports: {{ errors.unhandled() }}</p>
+<button (click)="state.fail.set(false)">Repair condition</button>
+@boundary {
+  <boundary-risky-child-255 />
+} @error {
+  <p role="alert">Failure reported through onViewError.</p>
+  <button (click)="$reset()">Retry reported view</button>
+}

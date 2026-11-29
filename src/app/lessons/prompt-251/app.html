@@ -1,0 +1,7 @@
+<h2>Template error boundary</h2>
+<button (click)="count.update(increment)">Healthy sibling: {{ count() }}</button>
+@boundary {
+  <boundary-risky-child-251 />
+} @error {
+  <p role="alert">This lesson panel failed safely.</p>
+}

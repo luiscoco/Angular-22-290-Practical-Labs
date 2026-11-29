@@ -1,0 +1,7 @@
+<h2>Zoneless asynchronous stability</h2>
+<button (click)="load()">Start tracked work</button>
+<p role="status">{{ status() }}</p>
+<p>
+  The included unit test waits for fixture.whenStable() rather than manually forcing rendering after
+  every state write.
+</p>

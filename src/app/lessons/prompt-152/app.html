@@ -1,0 +1,10 @@
+<h2>Shared shopping cart store</h2>
+<button (click)="cart.add({ id: 1, name: 'Book', price: 12 })">Add Book</button
+><button (click)="cart.add({ id: 2, name: 'Pen', price: 3 })">Add Pen</button>
+@for (item of cart.items(); track item.id) {
+  <p>
+    {{ item.name }} × {{ item.quantity }}
+    <button (click)="cart.remove(item.id)">Remove {{ item.name }}</button>
+  </p>
+}
+<strong>Total: {{ cart.total() | currency: 'EUR' }}</strong>

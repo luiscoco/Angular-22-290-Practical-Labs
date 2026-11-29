@@ -1,0 +1,3 @@
+<h2>Guarded child route</h2>
+<button (click)="auth.signedIn.set(!auth.signedIn())">Signed in: {{ auth.signedIn() }}</button
+><a routerLink="private">Open protected course</a><router-outlet />
